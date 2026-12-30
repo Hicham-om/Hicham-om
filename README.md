@@ -1,4 +1,7 @@
-![Hicham Ouikrim, software engineer. A sailboat drifts past a hillside pagoda at sunset.](assets/sunset.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/main/assets/sunset-still.svg">
+  <img width="100%" alt="Hicham Ouikrim, software engineer. A sailboat drifts past a hillside pagoda at sunset." src="assets/sunset.svg?v=2">
+</picture>
 
 I’m **Hicham Ouikrim**, the software engineer behind **WYDstudio**. I build web and desktop apps with TypeScript, Python and SQL. I also like drawing skies in code, from an animated sun in OpenGL to the pixel sunset above.
 
@@ -56,8 +59,10 @@ I’m **Hicham Ouikrim**, the software engineer behind **WYDstudio**. I build we
 ### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dusk.svg">
-  <img width="100%" alt="A snake following my GitHub contributions over the past year" src="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dawn.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dusk-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dawn-still.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dusk.svg?v=2">
+  <img width="100%" alt="My GitHub contributions over the past year" src="https://raw.githubusercontent.com/Hicham-om/Hicham-om/output/dawn.svg?v=2">
 </picture>
 
 <sub>Drawn daily with <a href="https://github.com/Platane/snk">Platane/snk</a> · <a href="https://github.com/Hicham-om/Hicham-om/blob/main/assets/sunset.svg">Sunset SVG source</a></sub>
