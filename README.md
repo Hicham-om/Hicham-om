@@ -1,8 +1,29 @@
 ![Hicham Ouikrim, software engineer. A sailboat drifts past a hillside pagoda at sunset.](assets/sunset.svg)
 
-I’m Hicham, the developer behind **WYDstudio**. I keep finding excuses to draw skies in code, from an animated sun in OpenGL to the pixel sunset above.
+I’m **Hicham Ouikrim**, the software engineer behind **WYDstudio**. I build web and desktop apps with TypeScript, Python and SQL. I also like drawing skies in code, from an animated sun in OpenGL to the pixel sunset above.
 
-## Featured projects
+[Windows app](https://github.com/Hicham-om/ZJUT-APP/releases/latest) &nbsp; · &nbsp; [Weather demo](https://hicham-om.github.io/weather-dashboard/) &nbsp; · &nbsp; [Projects](https://github.com/Hicham-om?tab=repositories)
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/Hicham-om/ZJUT-APP">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Hicham-om/Hicham-om/main/assets/zjut-narrow.png">
+  <img width="100%" alt="Play Together showing upcoming campus games" src="assets/zjut.png">
+</picture>
+</a>
+</td>
+<td width="50%" valign="middle">
+<strong><a href="https://github.com/Hicham-om/ZJUT-APP">ZJUT APP</a></strong>
+<p>A Windows app for campus games, lost items and secondhand sales.</p>
+<p>When two players claim the last spot, a SQLite transaction gives it to just one.</p>
+<sub>Python · React · Rust · SQLite</sub>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -27,10 +48,10 @@ I’m Hicham, the developer behind **WYDstudio**. I keep finding excuses to draw
 </tr>
 </table>
 
-### Desktop & graphics
+### Graphics and databases
 
-- **[OpenGL landscape](https://github.com/Hicham-om/opengl-3d-graphics-scene)** — I built a cave from extruded shapes and animated the sun in a C++ course engine.
-- **[Online Store](https://github.com/Hicham-om/online-store-db-system)** — A Java Swing desktop app that uses MySQL triggers to award loyalty points as orders come in.
+- **[OpenGL landscape](https://github.com/Hicham-om/opengl-3d-graphics-scene)** uses a C++ course engine. I built the cave from extruded shapes and animated the sun.
+- **[Online Store](https://github.com/Hicham-om/online-store-db-system)** uses Java Swing for the desktop interface and MySQL triggers to award loyalty points when customers place orders.
 
 ### Contributions
 
